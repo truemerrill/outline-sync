@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "outline-sync"
+version = "0.1.0"
+description = "CLI tool for syncing Outline documents to local Markdown files"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+    "click>=8.1",
+]
+
+[project.scripts]
+outline-sync = "outline_sync.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "responses>=0.25",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/outline_sync"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

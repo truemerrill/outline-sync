@@ -1,0 +1,6 @@
+base_url = "https://app.getoutline.com"
+api_key  = ""
+
+# [[pages]]
+# id       = "your-document-uuid"
+# filename = "local-file.md"
